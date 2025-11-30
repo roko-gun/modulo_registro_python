@@ -1,0 +1,41 @@
+REPORTE DE USUARIOS REGISTRADOS
+==================================================
+
+ID: 1
+Nombre: ronal gonzalez
+Departamento: sistemas
+Cargo: aprendiz
+Fecha Registro: 2025-09-26 19:14:58
+Imágenes: 30
+------------------------------
+ID: 80110572
+Nombre: Ronal Alberto Gonzalez Fonseca
+Departamento: Contabilidad
+Cargo: Contador
+Fecha Registro: 2025-11-10 11:04:10
+Imágenes: 30
+------------------------------
+ID: 34567987
+Nombre: Eleonor Campos
+Departamento: Sistemas
+Cargo: Jefe de Sistemas
+Fecha Registro: 2025-11-11 21:20:33
+Imágenes: 30
+------------------------------
+ID: 11456738
+Nombre: juan parra
+Departamento: sistemas
+Cargo: ingeniero
+Fecha Registro: 2025-11-21 19:34:32
+Imágenes: 30
+------------------------------
+ID: 32568978
+Nombre: Pedro Antonio Campo
+Departamento: Recursos Humanos
+Cargo: Jefe de Recursos Humanos
+Fecha Registro: 2025-11-24 16:44:06
+Imágenes: 30
+------------------------------
+
+Total de usuarios: 5
+Total de reconocimientos: 928
